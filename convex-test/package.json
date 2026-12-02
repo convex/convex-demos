@@ -12,7 +12,7 @@
     "test:coverage": "vitest run --coverage --coverage.reporter=text"
   },
   "dependencies": {
-    "convex": "1.51.0"
+    "convex": "1.51.1"
   },
   "devDependencies": {
     "@convex-dev/workpool": "^0.4.14",
