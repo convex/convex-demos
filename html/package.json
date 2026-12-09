@@ -6,7 +6,7 @@
     "build": "echo build steps are for squares"
   },
   "devDependencies": {
-    "convex": "1.51.1",
+    "convex": "1.51.2",
     "typescript": "~5.0.3"
   }
 }

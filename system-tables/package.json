@@ -6,10 +6,10 @@
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "convex": "1.51.1",
+    "convex": "1.51.2",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
-    "react-router-dom": "^6.30.6"
+    "react-router": "^7.18.7"
   },
   "devDependencies": {
     "@types/babel__core": "^7.20.0",

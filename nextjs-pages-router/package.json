@@ -10,10 +10,10 @@
     "lint:ci": "npm run lint -- --max-warnings=0"
   },
   "dependencies": {
-    "next": "^15.5.28",
+    "next": "^15.5.29",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
-    "convex": "1.51.1",
+    "convex": "1.51.2",
     "@auth0/auth0-react": "2.15.1"
   },
   "devDependencies": {

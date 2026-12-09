@@ -6,7 +6,7 @@
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "convex": "1.51.1",
+    "convex": "1.51.2",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "zod": "^4.6.6",
