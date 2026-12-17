@@ -7,7 +7,7 @@
     "build": "tsc"
   },
   "dependencies": {
-    "convex": "1.51.2",
+    "convex": "1.52.0",
     "dotenv": "^16.4.7",
     "ws": "8.23.1",
     "tsx": "^4.19.4"

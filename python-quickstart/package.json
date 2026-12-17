@@ -6,6 +6,6 @@
     "build": "echo build steps are for squares"
   },
   "dependencies": {
-    "convex": "1.51.2"
+    "convex": "1.52.0"
   }
 }
